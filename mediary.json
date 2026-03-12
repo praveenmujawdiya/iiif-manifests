@@ -1,0 +1,55 @@
+{
+  "@context": "https://iiif.io/api/presentation/3/context.json",
+  "id": "https://mediary.survos.com/iiif/3/62f15689a834de70/manifest",
+  "type": "Manifest",
+  "label": {
+    "en": [
+      "Asset 62f15689a834de70"
+    ]
+  },
+  "thumbnail": [
+    {
+      "id": "https://mediary.survos.com/iiif/2/62f15689a834de70/full/192,/0/default.jpg",
+      "type": "Image",
+      "format": "image/jpeg",
+      "width": 192,
+      "height": 192
+    }
+  ],
+  "items": [
+    {
+      "id": "https://mediary.survos.com/iiif/3/62f15689a834de70/manifest/canvas/p1",
+      "type": "Canvas",
+      "width": 1600,
+      "height": 1206,
+      "items": [
+        {
+          "id": "https://mediary.survos.com/iiif/3/62f15689a834de70/manifest/page/p1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://mediary.survos.com/iiif/3/62f15689a834de70/manifest/annotation/p1-image",
+              "type": "Annotation",
+              "motivation": "painting",
+              "target": "https://mediary.survos.com/iiif/3/62f15689a834de70/manifest/canvas/p1",
+              "body": {
+                "id": "https://mediary.survos.com/iiif/2/62f15689a834de70/full/max/0/default.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1600,
+                "height": 1206,
+                "service": [
+                  {
+                    "id": "https://mediary.survos.com/iiif/2/62f15689a834de70",
+                    "type": "ImageService2",
+                    "profile": "level0"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
